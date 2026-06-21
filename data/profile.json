@@ -1,0 +1,169 @@
+{
+  "name": {
+    "first": "Prudhvi",
+    "last": "Medisetti",
+    "full": "Medisetti Prudhvi"
+  },
+  "email": "pardhupavan457@gmail.com",
+  "tagline": "B.Tech CSE Student passionate about building intelligent solutions with AI and full-stack development.",
+  "description": "B.Tech CSE Student at Aditya College of Engineering & Technology. Building AI-powered applications and innovative digital solutions.",
+  "roles": {
+    "short": "CSE Student & Developer",
+    "detailed": "Full-Stack Developer · AI Engineer · Problem Solver"
+  },
+  "location": {
+    "based": "Hyderabad, India",
+    "availability": "Open to Internships & Opportunities",
+    "timezone": "IST",
+    "timezoneLabel": "INDIA STANDARD TIME"
+  },
+  "available": true,
+  "profileImage": "/assets/profile-prudhvi.jpg",
+  "bio": "I'm a B.Tech CSE student with a CGPA of 7.91 at Aditya College of Engineering & Technology. I specialize in building intelligent AI systems and full-stack applications. I'm passionate about solving real-world problems through technology and have developed projects ranging from gamified learning platforms to proctoring systems.",
+  "stats": [
+    { "value": "4",  "label": "Projects Completed" },
+    { "value": "9",  "label": "Technical Skills" },
+    { "value": "4",   "label": "Certifications" }
+  ],
+  "skills": [
+    "Python",
+    "Java",
+    "C",
+    "C++",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Git",
+    "Data Structures",
+    "Artificial Intelligence"
+  ],
+  "experience": [
+    {
+      "id": 1,
+      "role": "B.Tech Computer Science & Engineering",
+      "company": "Aditya College of Engineering & Technology",
+      "companyShort": "ACET",
+      "type": "Student",
+      "location": "Hyderabad, India",
+      "period": "2022",
+      "periodEnd": "Present",
+      "bullets": [
+        "CGPA: 7.91 - Maintaining strong academic performance in core CSE courses",
+        "Active participant in hackathons and coding competitions",
+        "Developed multiple AI and full-stack projects demonstrating practical application of theory"
+      ],
+      "desc": "Pursuing B.Tech in Computer Science with focus on AI, full-stack development, and problem-solving.",
+      "tech": ["Python", "Java", "C++", "Web Development", "AI/ML"]
+    },
+    {
+      "id": 2,
+      "role": "AI & Emerging Technologies",
+      "company": "IBM SkillsBuild Certification",
+      "companyShort": "IBM",
+      "type": "Certification",
+      "location": "Online",
+      "period": "2024",
+      "periodEnd": "2024",
+      "bullets": [
+        "Completed comprehensive AI fundamentals and applications course",
+        "Gained hands-on experience with AI frameworks and tools",
+        "Earned industry-recognized IBM certification in AI"
+      ],
+      "desc": "Advanced training in artificial intelligence, machine learning, and emerging technologies.",
+      "tech": ["AI", "ML", "Python", "Data Science"]
+    },
+    {
+      "id": 3,
+      "role": "Information Technology & Professional Development",
+      "company": "Multiple Certifications",
+      "companyShort": "IT CERTS",
+      "type": "Certification",
+      "location": "Online",
+      "period": "2023",
+      "periodEnd": "Present",
+      "bullets": [
+        "Cisco C Essentials - Networking and security fundamentals",
+        "ITS HTML & CSS - Web development essentials",
+        "Microsoft Office Specialist (MOS) - Productivity tools mastery"
+      ],
+      "desc": "Industry-recognized certifications spanning networking, web development, and professional tools.",
+      "tech": ["Networking", "HTML", "CSS", "Office Suite"]
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "AI Gamified Learning Platform",
+      "subtitle": "Interactive learning through game mechanics and AI",
+      "type": "AI/Education Technology",
+      "link": "https://github.com/medisetti-prudhvi",
+      "image": "/assets/project-gamefideai.png",
+      "tech": ["Python", "AI", "Frontend", "Database"],
+      "desc": "An innovative learning platform that uses AI and gamification to make education engaging and effective. Features adaptive learning paths, real-time feedback, and intelligent difficulty scaling based on student performance."
+    },
+    {
+      "id": 2,
+      "title": "JP Residences",
+      "subtitle": "Real estate property management system",
+      "type": "Web Application",
+      "link": "https://github.com/medisetti-prudhvi",
+      "image": "/assets/project-placeholder-2.png",
+      "tech": ["JavaScript", "HTML", "CSS", "Backend"],
+      "desc": "A comprehensive real estate management system for JP Residences. Streamlines property listings, tenant management, and maintenance requests through an intuitive user interface."
+    }
+  ],
+  "publications": [
+    {
+      "id": 1,
+      "title": "AI-Based Online Proctoring System",
+      "platform": "Academic Project",
+      "year": "2024",
+      "link": "https://github.com/medisetti-prudhvi",
+      "desc": "Developed an intelligent proctoring system using AI and computer vision to ensure academic integrity in online exams. Features real-time monitoring, anomaly detection, and comprehensive audit trails."
+    },
+    {
+      "id": 2,
+      "title": "Smart Game for Pollution Reduction",
+      "platform": "Academic Project",
+      "year": "2024",
+      "link": "https://github.com/medisetti-prudhvi",
+      "desc": "Created an engaging interactive game designed to educate players about environmental pollution and sustainable practices. Combines gaming mechanics with real-world environmental awareness."
+    },
+    {
+      "id": 3,
+      "title": "IBM SkillsBuild AI Certification",
+      "platform": "IBM Certification",
+      "year": "2024",
+      "link": "#",
+      "desc": "Advanced certification in artificial intelligence and machine learning from IBM."
+    },
+    {
+      "id": 4,
+      "title": "Cisco C Essentials",
+      "platform": "Cisco Certification",
+      "year": "2023",
+      "link": "#",
+      "desc": "Professional certification in networking essentials and cybersecurity fundamentals."
+    },
+    {
+      "id": 5,
+      "title": "Information Technology Specialist",
+      "platform": "ITS Certification - HTML & CSS",
+      "year": "2023",
+      "link": "#",
+      "desc": "Industry-recognized certification in web development technologies - HTML5 and CSS3."
+    },
+    {
+      "id": 6,
+      "title": "Microsoft Office Specialist (MOS)",
+      "platform": "Microsoft Certification",
+      "year": "2023",
+      "link": "#",
+      "desc": "Professional certification in Microsoft Office productivity tools and applications."
+    }
+  ],
+  "socials": [
+    { "label": "GitHub",    "href": "https://github.com/Prudhvi2006" },
+    { "label": "LinkedIn",  "href": "https://www.linkedin.com/in/medisetti-prudhvi/" }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "site": {
+    "tagline": "Medisetti Prudhvi | Portfolio"
+  },
+  "hero": {
+    "taglineHighlight": "B.Tech CSE Student & AI Developer",
+    "freelanceNote": "Open to internships and exciting opportunities.",
+    "availableLabel": "Available for Opportunities",
+    "pills": ["Python", "AI/ML", "Full-Stack", "Hyderabad"],
+    "specialistStat": { "value": "AI & Development", "label": "Specialist" }
+  },
+  "interstitial": {
+    "availabilityLabel": "Availability",
+    "basedInLabel": "Based in",
+    "statLabels": ["Projects\ncompleted", "Skills\nmastered", "Certifications\nearned"]
+  },
+  "footer": {
+    "eyebrow": "Let's build something intelligent",
+    "ctaLines": ["Let's create", "something", "remarkable"],
+    "ctaAccent": "together."
+  }
+}

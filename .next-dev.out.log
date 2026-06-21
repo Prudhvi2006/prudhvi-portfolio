@@ -1,0 +1,16 @@
+▲ Next.js 16.2.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://0.0.0.0:3000
+✓ Ready in 6.3s
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+Creating turbopack project {
+  dir: 'C:\\Users\\pardh\\Downloads\\cinema-portfolio-template-main\\cinema-portfolio-template-main',
+  testMode: true
+}
+
+○ Compiling / ...
+ HEAD / 200 in 5.1s (next.js: 3.8s, application-code: 1352ms)
